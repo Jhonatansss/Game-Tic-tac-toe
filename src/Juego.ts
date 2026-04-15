@@ -4,7 +4,7 @@ import { io, Socket } from "socket.io-client";
 const k = kaplay();
 
 
-const socket: Socket = io("http://localhost:3000");
+const socket: Socket = io();
 let myRole: string = "Conectando..."; // Iniciamos con un mensaje de espera
 
 k.scene("main", () => {

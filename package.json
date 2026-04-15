@@ -5,11 +5,9 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "start": "node dist/Server.js",
-    "client": "vite",
-    "server": "ts-node src/Server.ts",
-    "build": "tsc && vite build"
+"dev": "vite",
+  "build": "vite build && tsc",
+  "start": "node dist-server/Server.js"
   },
   "keywords": [],
   "author": "",
